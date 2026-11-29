@@ -7,6 +7,12 @@
     "verification": "https://youtu.be/ca41eC_P2YE",
     "percentToQualify": 100,
     "password": "Hitboxes",
-    "records": [
+    "records": [       
+  {
+            "user": "ShayK47",
+            "link": "https://youtu.be/gDIzVtnjifU?si=4U1nf4ETd25BpHVS",
+            "percent": 100,
+            "hz": 360
+        }
     ]
 }
