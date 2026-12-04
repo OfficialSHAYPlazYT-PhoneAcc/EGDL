@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Hitboxes",
     "records": [
+         {
+            "user": "ShayK47",
+            "link": "https://youtu.be/A1eEgxe7OG4?si=5sWapKdtz2cJE-IR",
+            "percent": 100,
+            "hz": 360
+        }
     ]
 }
