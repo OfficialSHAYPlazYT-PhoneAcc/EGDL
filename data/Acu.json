@@ -1,0 +1,18 @@
+{
+    "id": "scratch.mit.edu/projects/1313260529",
+    "name": "Ephemeral Abyss",
+    "author": "MoseCoder",
+    "creators": ["MoseCoder"],
+    "verifier": "KINGMAST3R2O1O",
+    "verification": "https://www.youtube.com/watch?v=hN0Mb7ANYug",
+    "percentToQualify": "100",
+    "password": "Hitboxes OR None",
+    "records": [
+         {
+            "user": "ShayK47",
+            "link": "https://youtu.be/BkbU_QQ4jA4",
+            "percent": 100,
+            "hz": 360
+        }
+    ]
+}
