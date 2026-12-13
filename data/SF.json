@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Hitboxes",
     "records": [
+        {
+            "user": "TheStar946",
+            "link": "https://www.twitch.tv/thestar_946/clip/AffluentSlickMetalAllenHuhu-_ev1XzMWB0XNpjyW",
+            "percent": 100,
+            "hz": 360
+        }
     ]
 }
