@@ -8,6 +8,12 @@
     "percentToQualify": 100,
     "password": "Hitboxes",
     "records": [
+        {
+            "user": "TheStar946",
+            "link": "https://www.twitch.tv/thestar_946/clip/SparklingThoughtfulStarlingRiPepperonis-wjeGz_G9_xMwPYNe?tt_content=url&tt_medium=clips_api",
+            "percent": 100,
+            "hz": 360
+        }
     ]
 }
 
